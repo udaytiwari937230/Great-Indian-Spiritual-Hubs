@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore India's famous spiritual destinations, temples, sacred rivers and cultural heritage.">
+  <meta name="keywords" content="Indian spirituality, Varanasi, Ayodhya, Haridwar, Bodh Gaya, Golden Temple, Rameswaram">
+  <meta name="author" content="Student Project">
+  <title>The Great Indian Spiritual Hubs</title>
+
+  <!-- Bootstrap 5 CSS and Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: Georgia, serif; background: #fffaf0; color: #443322; margin: 0; }
+    header, footer { background: #713c19; }
+    header { position: sticky; top: 0; z-index: 1000; }
+    .navbar { padding: 10px 0; }
+    .navbar-brand, .header-title { color: #ffe0a3 !important; font-weight: bold; }
+    .header-title { font-size: 23px; text-align: center; letter-spacing: .5px; }
+    .nav-link { color: white !important; margin: 0 3px; padding: 8px !important; font-size: 14px; }
+    .nav-link i { color: #ffdf9e; margin-right: 4px; }
+    .nav-link:hover { background: #a94f17; border-radius: 5px; }
+    .hero {
+      background: linear-gradient(rgba(0,0,0,.48), rgba(0,0,0,.68)),
+      url("https://commons.wikimedia.org/wiki/Special:FilePath/Dashashwamedh%20Ghat%20in%20Varanasi.jpg?width=1600");
+      background-size: cover; background-position: center; min-height: 500px;
+      display: flex; align-items: center; justify-content: center; text-align: center; color: white;
+    }
+    .hero h1 { font-size: 46px; font-weight: bold; }
+    .section-title { text-align: center; color: #9b4d16; font-weight: bold; margin-bottom: 30px; }
+    .about-section, .feedback, .video-box { background: #f4e5cd; }
+    .destination-card { height: 100%; border: 0; box-shadow: 0 3px 10px rgba(0,0,0,.15); transition: .3s; }
+    .destination-card:hover { transform: translateY(-5px); }
+    .destination-card img { height: 230px; object-fit: cover; }
+    .destination-card h5 { color: #914514; font-weight: bold; }
+    .btn-spiritual { background: #a94f17; color: white; border: 0; }
+    .btn-spiritual:hover { background: #713c19; color: white; }
+    .place-section { padding: 60px 0; border-bottom: 1px solid #ead8bd; }
+    .place-section img { width: 100%; height: 330px; object-fit: cover; border-radius: 10px; }
+    .gallery img { width: 100%; height: 230px; object-fit: cover; border-radius: 10px; transition: .3s; }
+    .gallery img:hover { transform: scale(1.03); }
+    .video-box { padding: 25px; border-radius: 10px; height: 100%; }
+    .video-icon { font-size: 55px; color: #a94f17; }
+    footer { color: white; text-align: center; padding: 30px; }
+    section { scroll-margin-top: 95px; }
+    @media(max-width: 768px) {
+      .header-title { font-size: 17px; margin-bottom: 8px; }
+      .navbar-nav { flex-direction: row; flex-wrap: wrap; justify-content: center; }
+      .nav-link { font-size: 12px; padding: 7px !important; }
+      .hero h1 { font-size: 32px; }
+      .hero { min-height: 400px; }
+    }
+  </style>
+</head>
+
+<body>
+<header>
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container d-flex flex-column">
+      <a class="navbar-brand header-title" href="#home">
+        <i class="bi bi-flower1"></i> The Great Indian Spiritual Hubs <i class="bi bi-flower1"></i>
+      </a>
+      <div class="navbar-nav flex-row flex-wrap justify-content-center">
+        <a class="nav-link" href="#home"><i class="bi bi-house-door-fill"></i>Home</a>
+        <a class="nav-link" href="#about"><i class="bi bi-info-circle-fill"></i>About</a>
+        <a class="nav-link" href="#destinations"><i class="bi bi-geo-alt-fill"></i>Destinations</a>
+        <a class="nav-link" href="#gallery"><i class="bi bi-images"></i>Gallery</a>
+        <a class="nav-link" href="#videos"><i class="bi bi-play-circle-fill"></i>Videos</a>
+        <a class="nav-link" href="#feedback"><i class="bi bi-chat-square-text-fill"></i>Feedback</a>
+        <a class="nav-link" href="https://www.figma.com/design/peHnBufvnsNk0l5CSwuJai" target="_blank" rel="noopener noreferrer">
+          <i class="bi bi-phone-fill"></i>Get App
+        </a>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="container">
+      <h1>The Great Indian Spiritual Hubs</h1>
+      <p class="fs-5 mt-3">Discover the Divine Beauty, Culture and Spirituality of India.</p>
+      <p>Explore India's sacred destinations and ancient traditions.</p>
+      <a href="#destinations" class="btn btn-spiritual btn-lg mt-3"><i class="bi bi-compass"></i> Explore Destinations</a>
+    </div>
+  </section>
+
+  <section class="about-section py-5" id="about">
+    <div class="container">
+      <h2 class="section-title">About Indian Spiritual Heritage</h2>
+      <div class="row align-items-center g-4">
+        <div class="col-md-6">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Dashashwamedh%20Ghat%20in%20Varanasi.jpg?width=1000"
+               alt="Varanasi Ganga Ghats" title="Indian Spiritual Heritage" class="img-fluid rounded shadow"
+               width="600" height="400" loading="lazy">
+        </div>
+        <div class="col-md-6">
+          <p class="fs-5">India is a land of spirituality, devotion, ancient traditions and cultural diversity.</p>
+          <p>It is home to many sacred destinations that attract visitors from different parts of the world.</p>
+          <p>These spiritual hubs represent peace, faith, humanity and the rich heritage of our country.</p>
+          <a href="#destinations" class="btn btn-spiritual">Discover More</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-5" id="destinations">
+    <div class="container">
+      <h2 class="section-title"><i class="bi bi-geo-alt-fill"></i> Famous Spiritual Destinations</h2>
+      <p class="text-center mb-5">Explore six beautiful and famous spiritual places of India.</p>
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6"><article class="card destination-card">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Dashashwamedh%20Ghat%20in%20Varanasi.jpg?width=1000" class="card-img-top" alt="Varanasi holy Ganga Ghats" loading="lazy">
+          <div class="card-body"><h5>1. Varanasi, Uttar Pradesh</h5><p>One of the oldest living cities in the world, famous for the River Ganga, ancient temples and evening Ganga Aarti.</p><a href="#varanasi" class="btn btn-spiritual">Explore More</a></div>
+        </article></div>
+        <div class="col-lg-4 col-md-6"><article class="card destination-card">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ram%20Mandir%20Ayodhya.png?width=1000" class="card-img-top" alt="Ram Mandir in Ayodhya" loading="lazy">
+          <div class="card-body"><h5>2. Ayodhya, Uttar Pradesh</h5><p>Traditionally regarded as the birthplace of Lord Rama and home to the important Ram Mandir.</p><a href="#ayodhya" class="btn btn-spiritual">Explore More</a></div>
+        </article></div>
+        <div class="col-lg-4 col-md-6"><article class="card destination-card">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Har%20ki%20Pauri%20Haridwar.jpg?width=1000" class="card-img-top" alt="Har Ki Pauri in Haridwar" loading="lazy">
+          <div class="card-body"><h5>3. Haridwar, Uttarakhand</h5><p>A sacred city beside the Ganga River, famous for Har Ki Pauri and its Ganga Aarti.</p><a href="#haridwar" class="btn btn-spiritual">Explore More</a></div>
+        </article></div>
+        <div class="col-lg-4 col-md-6"><article class="card destination-card">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Mahabodhi%20Temple%2C%20Bodh%20Gaya.jpg?width=1000" class="card-img-top" alt="Mahabodhi Temple in Bodh Gaya" loading="lazy">
+          <div class="card-body"><h5>4. Bodh Gaya, Bihar</h5><p>The place where Gautama Buddha attained enlightenment under the Bodhi Tree.</p><a href="#bodhgaya" class="btn btn-spiritual">Explore More</a></div>
+        </article></div>
+        <div class="col-lg-4 col-md-6"><article class="card destination-card">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Golden%20Temple%20-%20Amritsar%20India.jpg?width=1000" class="card-img-top" alt="Golden Temple in Amritsar" loading="lazy">
+          <div class="card-body"><h5>5. Golden Temple, Punjab</h5><p>Sri Harmandir Sahib is known for its golden architecture, equality and community kitchen called Langar.</p><a href="#goldentemple" class="btn btn-spiritual">Explore More</a></div>
+        </article></div>
+        <div class="col-lg-4 col-md-6"><article class="card destination-card">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ramanathaswamy%20Temple%2C%20Rameswaram.jpg?width=1000" class="card-img-top" alt="Ramanathaswamy Temple in Rameswaram" loading="lazy">
+          <div class="card-body"><h5>6. Rameswaram, Tamil Nadu</h5><p>An important pilgrimage destination famous for the Ramanathaswamy Temple and its long corridors.</p><a href="#rameswaram" class="btn btn-spiritual">Explore More</a></div>
+        </article></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Destination detail sections -->
+  <section class="place-section" id="varanasi"><div class="container"><article class="row align-items-center g-4">
+    <div class="col-md-6"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Dashashwamedh%20Ghat%20in%20Varanasi.jpg?width=1000" alt="Varanasi Ganga Ghats" title="Varanasi" loading="lazy"></div>
+    <div class="col-md-6"><h2 class="section-title">Varanasi – The City of Light</h2><p>Situated on the banks of the River Ganga in Uttar Pradesh, Varanasi is famous for Dashashwamedh Ghat, Kashi Vishwanath Temple and Ganga Aarti.</p><p><b>Special Attraction:</b> Evening Ganga Aarti.</p><a href="https://www.incredibleindia.gov.in/" target="_blank" rel="noopener noreferrer" class="btn btn-spiritual">Visit Tourism Website</a> <a href="#destinations" class="btn btn-outline-dark">Back</a></div>
+  </article></div></section>
+
+  <section class="place-section" id="ayodhya"><div class="container"><article class="row align-items-center g-4">
+    <div class="col-md-6"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ram%20Mandir%20Ayodhya.png?width=1000" alt="Ram Mandir Ayodhya" title="Ayodhya" loading="lazy"></div>
+    <div class="col-md-6"><h2 class="section-title">Ayodhya – City of Lord Rama</h2><p>Ayodhya is an important spiritual destination in Uttar Pradesh, traditionally regarded as the birthplace of Lord Rama.</p><p><b>Special Attraction:</b> Ram Mandir.</p><a href="#destinations" class="btn btn-spiritual">Back to Destinations</a></div>
+  </article></div></section>
+
+  <section class="place-section" id="haridwar"><div class="container"><article class="row align-items-center g-4">
+    <div class="col-md-6"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Har%20ki%20Pauri%20Haridwar.jpg?width=1000" alt="Har Ki Pauri Haridwar" title="Haridwar" loading="lazy"></div>
+    <div class="col-md-6"><h2 class="section-title">Haridwar – Gateway to God</h2><p>One of the seven sacred cities of Hinduism, Haridwar is situated in Uttarakhand and is famous for Har Ki Pauri and the Ganga.</p><p><b>Special Attraction:</b> Har Ki Pauri.</p><a href="#destinations" class="btn btn-spiritual">Back to Destinations</a></div>
+  </article></div></section>
+
+  <section class="place-section" id="bodhgaya"><div class="container"><article class="row align-items-center g-4">
+    <div class="col-md-6"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Mahabodhi%20Temple%2C%20Bodh%20Gaya.jpg?width=1000" alt="Mahabodhi Temple Bodh Gaya" title="Bodh Gaya" loading="lazy"></div>
+    <div class="col-md-6"><h2 class="section-title">Bodh Gaya – Land of Enlightenment</h2><p>Bodh Gaya is a major Buddhist pilgrimage destination. Gautama Buddha attained enlightenment here under the Bodhi Tree.</p><p><b>Special Attraction:</b> Mahabodhi Temple.</p><a href="#destinations" class="btn btn-spiritual">Back to Destinations</a></div>
+  </article></div></section>
+
+  <section class="place-section" id="goldentemple"><div class="container"><article class="row align-items-center g-4">
+    <div class="col-md-6"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Golden%20Temple%20-%20Amritsar%20India.jpg?width=1000" alt="Golden Temple Amritsar" title="Golden Temple" loading="lazy"></div>
+    <div class="col-md-6"><h2 class="section-title">Golden Temple – Symbol of Peace</h2><p>Sri Harmandir Sahib in Amritsar, Punjab, is known for equality, humanity, devotion and its community kitchen called Langar.</p><p><b>Special Attraction:</b> Golden Temple and Langar.</p><a href="#destinations" class="btn btn-spiritual">Back to Destinations</a></div>
+  </article></div></section>
+
+  <section class="place-section" id="rameswaram"><div class="container"><article class="row align-items-center g-4">
+    <div class="col-md-6"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ramanathaswamy%20Temple%2C%20Rameswaram.jpg?width=1000" alt="Ramanathaswamy Temple Rameswaram" title="Rameswaram" loading="lazy"></div>
+    <div class="col-md-6"><h2 class="section-title">Rameswaram – Sacred Island</h2><p>Located in Tamil Nadu, Rameswaram is an important pilgrimage destination. Ramanathaswamy Temple is famous for its architecture and long corridors.</p><p><b>Special Attraction:</b> Ramanathaswamy Temple.</p><a href="#destinations" class="btn btn-spiritual">Back to Destinations</a></div>
+  </article></div></section>
+
+  <section class="py-5" id="gallery"><div class="container">
+    <h2 class="section-title"><i class="bi bi-images"></i> Spiritual India Gallery</h2>
+    <p class="text-center mb-4">A beautiful glimpse of Indian spiritual heritage.</p>
+    <div class="row g-3 gallery">
+      <div class="col-md-4"><a href="https://commons.wikimedia.org/wiki/Special:FilePath/Dashashwamedh%20Ghat%20in%20Varanasi.jpg" target="_blank" rel="noopener noreferrer"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Dashashwamedh%20Ghat%20in%20Varanasi.jpg?width=800" alt="Varanasi Ganga Ghats" loading="lazy"></a></div>
+      <div class="col-md-4"><a href="https://commons.wikimedia.org/wiki/Special:FilePath/Ram%20Mandir%20Ayodhya.png" target="_blank" rel="noopener noreferrer"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ram%20Mandir%20Ayodhya.png?width=800" alt="Ram Mandir Ayodhya" loading="lazy"></a></div>
+      <div class="col-md-4"><a href="https://commons.wikimedia.org/wiki/Special:FilePath/Har%20ki%20Pauri%20Haridwar.jpg" target="_blank" rel="noopener noreferrer"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Har%20ki%20Pauri%20Haridwar.jpg?width=800" alt="Haridwar Ganga" loading="lazy"></a></div>
+      <div class="col-md-4"><a href="https://commons.wikimedia.org/wiki/Special:FilePath/Mahabodhi%20Temple%2C%20Bodh%20Gaya.jpg" target="_blank" rel="noopener noreferrer"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Mahabodhi%20Temple%2C%20Bodh%20Gaya.jpg?width=800" alt="Bodh Gaya Mahabodhi Temple" loading="lazy"></a></div>
+      <div class="col-md-4"><a href="https://commons.wikimedia.org/wiki/Special:FilePath/Golden%20Temple%20-%20Amritsar%20India.jpg" target="_blank" rel="noopener noreferrer"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Golden%20Temple%20-%20Amritsar%20India.jpg?width=800" alt="Golden Temple Amritsar" loading="lazy"></a></div>
+      <div class="col-md-4"><a href="https://commons.wikimedia.org/wiki/Special:FilePath/Ramanathaswamy%20Temple%2C%20Rameswaram.jpg" target="_blank" rel="noopener noreferrer"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ramanathaswamy%20Temple%2C%20Rameswaram.jpg?width=800" alt="Rameswaram Temple" loading="lazy"></a></div>
+    </div>
+  </div></section>
+
+  <section class="py-5" id="videos"><div class="container">
+    <h2 class="section-title"><i class="bi bi-play-circle-fill"></i> Explore Spiritual India Through Videos</h2>
+    <p class="text-center mb-4">Watch videos about Indian culture and heritage.</p>
+    <div class="row g-4">
+      <div class="col-md-6"><div class="video-box text-center"><i class="bi bi-camera-video-fill video-icon"></i><h5 class="mt-3">Indian Spiritual Heritage</h5><p>Explore famous temples, sacred rivers and spiritual traditions of India.</p><a href="https://www.youtube.com/results?search_query=Indian+spiritual+heritage" target="_blank" rel="noopener noreferrer" class="btn btn-spiritual"><i class="bi bi-youtube"></i> Watch Videos</a></div></div>
+      <div class="col-md-6"><div class="video-box text-center"><i class="bi bi-play-btn-fill video-icon"></i><h5 class="mt-3">Famous Indian Temples</h5><p>Learn about the history and architecture of India's famous spiritual destinations.</p><a href="https://www.youtube.com/results?search_query=famous+Indian+temples+and+pilgrimage+places" target="_blank" rel="noopener noreferrer" class="btn btn-spiritual"><i class="bi bi-youtube"></i> Watch Videos</a></div></div>
+    </div>
+  </div></section>
+
+  <section class="feedback py-5" id="feedback"><div class="container">
+    <h2 class="section-title"><i class="bi bi-chat-square-text-fill"></i> Visitor Feedback Form</h2>
+    <p class="text-center">Share your views about Indian spiritual destinations.</p>
+    <form action="#feedback" method="get">
+      <div class="row justify-content-center"><div class="col-md-7">
+        <div class="mb-3"><label for="visitorName" class="form-label">Your Name</label><input type="text" class="form-control" id="visitorName" name="visitorName" placeholder="Enter your name" maxlength="50" required></div>
+        <div class="mb-3"><label for="visitorEmail" class="form-label">Email Address</label><input type="email" class="form-control" id="visitorEmail" name="visitorEmail" placeholder="Enter your email" required></div>
+        <div class="mb-3"><label for="favouritePlace" class="form-label">Favourite Spiritual Destination</label>
+          <select class="form-select" id="favouritePlace" name="favouritePlace" required>
+            <option value="" selected disabled>Select a destination</option>
+            <option>Varanasi</option><option>Ayodhya</option><option>Haridwar</option><option>Bodh Gaya</option><option>Golden Temple</option><option>Rameswaram</option>
+          </select>
+        </div>
+        <div class="mb-3"><label for="message" class="form-label">Your Feedback</label><textarea class="form-control" id="message" name="message" rows="4" maxlength="300" placeholder="Write your feedback here..." required></textarea></div>
+        <div class="text-center"><button type="submit" class="btn btn-spiritual btn-lg"><i class="bi bi-send-fill"></i> Submit Feedback</button> <button type="reset" class="btn btn-outline-dark btn-lg"><i class="bi bi-arrow-counterclockwise"></i> Reset</button></div>
+        <p class="small text-center mt-3 mb-0">Demo form: submission reloads this page; no feedback is stored or sent to a server.</p>
+      </div></div>
+    </form>
+  </div></section>
+
+  <section class="py-5 text-center" id="contact"><div class="container">
+    <h2 class="section-title">Discover the Spirit of India</h2>
+    <p class="fs-5">Experience the beauty of Indian traditions, sacred temples, rivers and cultures.</p>
+    <a href="#home" class="btn btn-spiritual btn-lg"><i class="bi bi-house-fill"></i> Back to Home</a>
+  </div></section>
+</main>
+
+<footer>
+  <h4><i class="bi bi-flower1"></i> The Great Indian Spiritual Hubs</h4>
+  <p>Celebrating India's Culture, Faith and Heritage.</p>
+  <p>Designed using HTML, CSS and Bootstrap 5.</p>
+  <p>Created by <b>Uday Tiwari</b> and <b>Madhav Rathi</b></p>
+  <p>© 2026 Indian Spiritual Heritage Project.</p>
+  <a href="#home" class="text-warning"><i class="bi bi-arrow-up-circle-fill"></i> Return to Top</a>
+</footer>
+</body>
+</html>
