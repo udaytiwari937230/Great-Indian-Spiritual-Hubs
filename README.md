@@ -1,4 +1,4 @@
-# Great-Indian-Spiritual-Hubs
+# Great-Indian-Spiritual-Hubs/n
 Name of the contributors : Madhav Rathi and Uday Tiwari
 Technologies Used : HTML,CSS BOOTSTAPS
 Live link : https://udaytiwari937230.github.io/Great-Indian-Spiritual-Hubs/
